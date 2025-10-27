@@ -126,7 +126,7 @@ function updatetotal(val,nombre){
              //console.log(`${character}:${count}(${percentage}%)`)
              //console.log('porcentage:',percentage)
              //character
-             const label1=document.createElement('p');
+             const label1=document.createElement('span');
              label1.textContent=`${l}`;
              label1.style.marginLeft='4px';
              label1.style.marginTop='-30px';
@@ -140,10 +140,10 @@ function updatetotal(val,nombre){
              //persentage
              const label2=document.createElement('p');
             label2.textContent=` ${count} (${percentage}%)`
+            
             label2.style.textAlign='right';
-            label2.style.marginTop='-15px';
             label2.style.marginTop='-20px';
-            label2.style.marginRight='-80px';
+            label2.style.marginRight='-100px';
             const div1=document.createElement('div');
             div1.style.width='80%';
            div1.style.height= '10px';
@@ -151,6 +151,7 @@ function updatetotal(val,nombre){
            div1.style.borderRadius=' 10px';
            div1.style.marginLeft='20px';
            div1.style.marginBottom='0px';
+          
            //ajouter les element
            result.append(div1);
            div1.append(bar);
