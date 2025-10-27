@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>character Counter</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body >
+    <div class="cont">
+        <div class="forme">
+          <div class="car"></div>
+          <div class="cr1"></div>
+          <div class="logo"> 
+             <div class="cr2"></div>
+          </div>
+       
+          <h6>Character Counter</h6>
+          <button id="toggleMode"> Dark Mode</button>
+
+        </div>
+        <h1>Analyse your text in real-time.</h1>
+        <textarea name="" id="" placeholder="Start typing...(or paste your text)" class="text"></textarea>
+        <div class="checktime">
+           <div class="checkbox">
+              <input type="checkbox" name="exclude" id="exclud">
+              <label for="space">Exclude Spaces</label>
+              <input type="checkbox" name="sets" id="set">
+              <label for="character">Set Character Limit</label>
+            </div>
+            <div class="time">
+                <p class="reading-time">Approx reading time:</p>
+               
+          
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card1">
+               <span class="total">00</span>
+               <p>Total character</p>
+            </div>
+            <div class="card2">
+               <span class="word">00</span>
+               <p>Word Count</p>
+            </div>
+            <div class="card3">
+                <span class="sentence">00</span>
+                <p>Sentence Count</p>
+            </div>
+        </div>
+        <h3>Letter Density</h3>
+        <div style="display: flex; flex-direction: column; gap: 15px;" class="results">
+          
+        </div>
+
+    </div>
+    
+    
+    <script src="char.js"></script>
+    
+</body>
+</html>
